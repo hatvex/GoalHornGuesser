@@ -1,6 +1,9 @@
 body {
   font-family: system-ui, sans-serif;
-  background: #0f172a;
+  background: 
+    linear-gradient(135deg, rgba(2, 6, 23, 0.85) 0%, transparent 45%, transparent 55%, rgba(2, 6, 23, 0.85) 100%),
+    linear-gradient(225deg, rgba(2, 6, 23, 0.85) 0%, transparent 45%, transparent 55%, rgba(2, 6, 23, 0.85) 100%),
+    #1e3a5f;
   color: #f8fafc;
   display: flex;
   justify-content: center;

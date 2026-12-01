@@ -10,9 +10,15 @@
   <div class="quiz-container">
     <h1>NHL Goal Horn Guesser</h1>
     <p id="score">Score: 0 / 0</p>
-    <button id="play-btn">🔊 Play Horn</button>
+    <button id="play-btn">Play Horn</button>
     <audio id="horn-audio"></audio>
-    <div id="options" class="options-grid"></div>
+
+    <div class="guess-box">
+      <input type="text" id="guess-input" list="nhl-teams" placeholder="Type NHL team name..." autocomplete="off">
+      <datalist id="nhl-teams"></datalist>
+      <button id="submit-btn">Submit Guess</button>
+    </div>
+
     <p id="feedback"></p>
     <button id="next-btn" style="display:none;">Next Horn</button>
   </div>
